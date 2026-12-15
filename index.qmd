@@ -1,7 +1,12 @@
 ---
 title: "Jakob Kasper"
 pagetitle: "Jakob Kasper"
+description: "Post-doctoral research fellow in political psychology at the Centre for the Politics of Feelings, University of London, working on affective polarization, its measurement, and its development in adolescence."
 ---
+
+```{=html}
+<img src="jakob.jpg" class="headshot" alt="Portrait of Jakob Kasper" width="600" height="714">
+```
 
 ::: {.hero}
 # Jakob Kasper
@@ -9,9 +14,7 @@ pagetitle: "Jakob Kasper"
 [Political Psychology · Political Behavior · Affective Polarization]{.lede}
 :::
 
-<img src="jakob.jpg" class="headshot" alt="Portrait of Jakob Kasper"/>
-
-I am an incoming **Post-Doctoral Research Fellow** at the [Centre for the Politics of Feelings](https://www.politics-of-feelings.com/), University of London, and am affiliated with the [Hot Politics Lab](https://www.hotpolitics.eu/). I am completing my **PhD** at the University of Amsterdam (Amsterdam School of Communication Research) as part of the MSCA doctoral network [Interdisciplinary Perspectives on the Politics of Adolescence and Democracy](https://www.ippad.eu/) (IP-PAD).
+I am a **Post-Doctoral Research Fellow** at the [Centre for the Politics of Feelings](https://www.politics-of-feelings.com/), University of London, and am affiliated with the [Hot Politics Lab](https://www.hotpolitics.eu/). I am completing my **PhD** at the University of Amsterdam (Amsterdam School of Communication Research) as part of the MSCA doctoral network [Interdisciplinary Perspectives on the Politics of Adolescence and Democracy](https://www.ippad.eu/) (IP-PAD).
 
 I study **political cognition and behavior**, with a particular focus on **affective polarization**: how to conceptualize and measure it, how it develops from **adolescence** onward, when it becomes a problem for **democracy**, and how to address it when it does. More broadly, I am interested in how **group identities and emotions** shape citizens' political judgments and information sharing, and what consequences this has for the political systems we live in. My work integrates perspectives from psychology and political science, combining measurement validation with large-scale survey experiments and intervention designs.
 
@@ -20,9 +23,9 @@ Before my PhD, I earned a Bachelor's and Master's degree in Psychology at the Un
 ## Selected publications
 
 ::: {.pubs}
-- Schumacher, G., **Kasper, J.**, Van der Velden, M. A. C. G., Zaslove, M., Rooduijn, M., & Bakker, B. N. (under review). *Strengthening democracy with interventions: A conceptual replication of a megastudy in the Netherlands.* [Preprint](https://doi.org/10.31234/osf.io/g2zfc_v1){.pub-link}
+- Schumacher, G., **Kasper, J.**, van der Velden, M. A. C. G., Zaslove, M., Rooduijn, M., & Bakker, B. N. (under review). *Broadening the recipe to strengthen democracy.* [Preprint](https://doi.org/10.31234/osf.io/g2zfc_v1){.pub-link}
 
-- **Kasper, J.**, Schumacher, G., te Brinke, L., Crone, E., & Bakker, B. N. (under review). *Coming of age in polarized times: Affective polarization across adolescence.* [Preprint](https://doi.org/10.31234/osf.io/6hazd_v1){.pub-link}
+- **Kasper, J.**, Schumacher, G., te Brinke, L., Crone, E., & Bakker, B. N. (revise & resubmit). *Coming of age in polarized times: Affective polarization across adolescence.* Nature Human Behaviour. [Preprint](https://doi.org/10.31234/osf.io/6hazd_v1){.pub-link}
 
 - **Kasper, J.**, Bakker, B. N., Lelkes, Y., & Schumacher, G. (under review). *Beyond valence: Arousal as a core dimension of affective polarization.* [Preprint](https://doi.org/10.31234/osf.io/5dfbj_v1){.pub-link}
 

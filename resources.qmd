@@ -19,4 +19,4 @@ Slides from a workshop on data visualization in the social and cognitive science
 
 [Download slides (PDF)](datavis.pdf){.btn-site download="Kasper_Borghi_datavis_workshop.pdf"}
 
-<iframe src="datavis.pdf#navpanes=0&view=FitH" class="pdf-frame resource-frame" title="Data visualization workshop slides (PDF)"></iframe>
+<iframe src="datavis.pdf#navpanes=0&view=FitH" class="pdf-frame resource-frame" title="Data visualization workshop slides (PDF)" loading="lazy"></iframe>

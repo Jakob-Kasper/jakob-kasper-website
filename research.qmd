@@ -5,18 +5,16 @@ pagetitle: "Research – Jakob Kasper"
 
 # Research
 
-My work centers on affective polarization: how to conceptualize it as a genuinely affective phenomenon, how to measure it well in multi-party democracies, how it emerges as young people come of age politically, and what to do about it. A full list, including talks, is in my [CV](cv.qmd); on [Google Scholar](https://scholar.google.com/citations?user=B0EWNtMAAAAJ&hl=nl&oi=ao) and [ORCID](https://orcid.org/0009-0009-1049-7157).
+My work centers on affective polarization: how to conceptualize it as a genuinely affective phenomenon, how to measure it well in multi-party democracies, how it emerges as young people come of age politically, and what to do about it. A full list, including talks, is in my [CV](cv.qmd); see also [Google Scholar](https://scholar.google.com/citations?user=B0EWNtMAAAAJ) and [ORCID](https://orcid.org/0009-0009-1049-7157).
 
 ## Peer-reviewed publications
 
 ::: {.pubs}
 - **Kasper, J.**, Schumacher, G., & Bakker, B. N. (2025). *Establishing the construct and predictive validity of brief measures of affective polarization.* European Journal of Political Research. [DOI](https://doi.org/10.1111/1475-6765.70022){.pub-link} [Shiny app](resources.qmd#brief-ap-app){.pub-link}
 
-- Laffineur, C., **Kasper, J.**, te Brinke, L., Bakker, B. N., & Schumacher, G. (2025). *Political interest, activism, and affective polarization: Dutch adolescents and adults are not that different.* Tijdschrift voor Communicatiewetenschap. [DOI](https://doi.org/10.5117/TCW2025.2.006.LAFF){.pub-link}
-
 - **Kasper, J.**, & Gilovich, T. (2025). *Do people prefer to share political information that boosts their ingroup or derogates the outgroup?* Journal of Experimental Psychology: General. [DOI](https://doi.org/10.1037/xge0001683){.pub-link}
 
-- **Kasper, J.**, & Bakker, B. N. (2025). Book review of Alexa Bankert, *When politics becomes personal: The effect of partisan identity on anti-democratic behavior.* Public Opinion Quarterly. [DOI](https://doi.org/10.1093/poq/nfaf025){.pub-link}
+- Laffineur, C., **Kasper, J.**, te Brinke, L., Bakker, B. N., & Schumacher, G. (2025). *Political interest, activism, and affective polarization: Dutch adolescents and adults are not that different.* Tijdschrift voor Communicatiewetenschap. [DOI](https://doi.org/10.5117/TCW2025.2.006.LAFF){.pub-link}
 
 - **Kasper, J.**, Fiedler, K., Kutzner, F., & Harris, C. (2023). *On the role of exploitation and exploration strategies in the maintenance of cognitive biases: Beyond the pursuit of instrumental rewards.* Memory & Cognition. [DOI](https://doi.org/10.3758/s13421-023-01393-8){.pub-link}
 :::
@@ -24,19 +22,25 @@ My work centers on affective polarization: how to conceptualize it as a genuinel
 ## Under review
 
 ::: {.pubs}
+- **Kasper, J.**, Schumacher, G., te Brinke, L., Crone, E., & Bakker, B. N. (revise & resubmit). *Coming of age in polarized times: Affective polarization across adolescence.* Nature Human Behaviour. [Preprint](https://doi.org/10.31234/osf.io/6hazd_v1){.pub-link}
+
 - **Kasper, J.**, Bakker, B. N., Lelkes, Y., & Schumacher, G. (under review). *Beyond valence: Arousal as a core dimension of affective polarization.* [Preprint](https://doi.org/10.31234/osf.io/5dfbj_v1){.pub-link}
 
-- Schumacher, G., **Kasper, J.**, Van der Velden, M. A. C. G., Zaslove, M., Rooduijn, M., & Bakker, B. N. (under review). *Strengthening democracy with interventions: A conceptual replication of a megastudy in the Netherlands.* [Preprint](https://doi.org/10.31234/osf.io/g2zfc_v1){.pub-link}
+- Schumacher, G., **Kasper, J.**, van der Velden, M. A. C. G., Zaslove, M., Rooduijn, M., & Bakker, B. N. (under review). *Broadening the recipe to strengthen democracy.* [Preprint](https://doi.org/10.31234/osf.io/g2zfc_v1){.pub-link}
 
-- **Kasper, J.**, Schumacher, G., te Brinke, L., Crone, E., & Bakker, B. N. (under review). *Coming of age in polarized times: Affective polarization across adolescence.* [Preprint](https://doi.org/10.31234/osf.io/6hazd_v1){.pub-link}
-
-- **Kasper, J.**, Lee, R. T., Pennycook, G., Binnendyk, J., & Sezer, O. (under review). *People overestimate support for "cancellation".* [Preprint](https://doi.org/10.31234/osf.io/pxva8_v3){.pub-link}
+- van de Wetering, J., Bakker, B. N., van den Bos, W., te Brinke, L., Green, K., van de Groep, S., **Kasper, J.**, Ma, I., Schumacher, G., Sweijen, S., & Crone, E. (under review). *Youth perspectives on polarization: Concerns and intervention pathways.*
 :::
 
 ## In preparation
 
 ::: {.pubs}
-- van de Wetering, J., Bakker, B. N., van den Bos, W., te Brinke, L., Green, K., van de Groep, S., **Kasper, J.**, Ma, I., Schumacher, G., Sweijen, S., & Crone, E. (in prep). *Youth perspectives on polarization: Concerns and intervention pathways.*
+- **Kasper, J.**, Lee, R. T., Pennycook, G., Binnendyk, J., & Sezer, O. (in prep). *People overestimate support for "cancellation".* [Preprint](https://doi.org/10.31234/osf.io/pxva8_v3){.pub-link}
 
 - Tsakiris, M., Arahal, I., **Kasper, J.**, Kegel, J., Nika, C., & Niraki, M. (in prep). *Coming of age at the ballot: Public and expert attitudes towards the ideal voting age.*
+:::
+
+## Book reviews
+
+::: {.pubs}
+- **Kasper, J.**, & Bakker, B. N. (2025). Review of *When politics becomes personal: The effect of partisan identity on anti-democratic behavior*, by Alexa Bankert. Public Opinion Quarterly. [DOI](https://doi.org/10.1093/poq/nfaf025){.pub-link}
 :::

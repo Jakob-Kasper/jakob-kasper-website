@@ -1,11 +1,13 @@
 project:
   type: website
   output-dir: docs
+  resources:
+    - fonts/OFL.txt
 
 website:
   title: "Jakob Kasper"
   site-url: https://www.jakobkasper.com
-  description: "Jakob Kasper – PhD researcher in political psychology at the University of Amsterdam, working on affective polarization, its measurement, and its development in adolescence."
+  description: "Jakob Kasper – Post-doctoral research fellow in political psychology at the Centre for the Politics of Feelings, University of London, working on affective polarization, its measurement, and its development in adolescence."
   open-graph: true
   search: false
   navbar:
@@ -20,13 +22,13 @@ website:
         href: media.qmd
     right:
       - icon: envelope
-        href: mailto:j.kasper@uva.nl
+        href: mailto:jakob.kasper@sas.ac.uk
         aria-label: "Email"
-      - icon: cloud
+      - icon: bluesky
         href: https://bsky.app/profile/jakobkas.bsky.social
         aria-label: "Bluesky"
       - icon: journal-text
-        href: https://scholar.google.com/citations?user=B0EWNtMAAAAJ&hl=nl&oi=ao
+        href: https://scholar.google.com/citations?user=B0EWNtMAAAAJ
         aria-label: "Google Scholar"
       - icon: linkedin
         href: https://www.linkedin.com/in/jakob-kasper-890914184/
@@ -40,11 +42,7 @@ format:
     theme: default
     css: style.css
     toc: false
-    # "custom" removes Quarto's three-column page grid. The old CSS turned that
-    # grid into a card and then centred main inside it with auto margins, which
-    # made main shrink to the width of its content (an iframe is only ~300px
-    # wide by default) — hence the very narrow CV column.
-    page-layout: custom
+    page-layout: custom   # no Quarto grid, layout is in style.css
     lang: en
     include-in-header:
       - text: |
