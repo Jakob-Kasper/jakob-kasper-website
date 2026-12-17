@@ -22,7 +22,7 @@ My work centers on affective polarization: how to conceptualize it as a genuinel
 ## Under review
 
 ::: {.pubs}
-- **Kasper, J.**, Schumacher, G., te Brinke, L., Crone, E., & Bakker, B. N. (revise & resubmit). *Coming of age in polarized times: Affective polarization across adolescence.* Nature Human Behaviour. [Preprint](https://doi.org/10.31234/osf.io/6hazd_v1){.pub-link}
+- **Kasper, J.**, Schumacher, G., te Brinke, L., Crone, E., & Bakker, B. N. (revise & resubmit). *Coming of age in polarized times: Affective polarization across adolescence.* [Preprint](https://doi.org/10.31234/osf.io/6hazd_v1){.pub-link}
 
 - **Kasper, J.**, Bakker, B. N., Lelkes, Y., & Schumacher, G. (under review). *Beyond valence: Arousal as a core dimension of affective polarization.* [Preprint](https://doi.org/10.31234/osf.io/5dfbj_v1){.pub-link}
 
